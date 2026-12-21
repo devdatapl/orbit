@@ -4,7 +4,7 @@ A full-stack enterprise application: organizations, teams, projects and tasks wi
 role-based access control and a transactional audit log.
 NestJS + Drizzle + PostgreSQL on the backend, Next.js + TanStack Query on the frontend.
 
-[![CI](https://github.com/golvoaz/orbit/actions/workflows/ci.yml/badge.svg)](./.github/workflows/ci.yml)
+[![CI](https://github.com/devdatapl/orbit/actions/workflows/ci.yml/badge.svg)](./.github/workflows/ci.yml)
 ![TypeScript](https://img.shields.io/badge/TypeScript-strict-3178c6)
 ![NestJS](https://img.shields.io/badge/NestJS-11-e0234e)
 ![Next.js](https://img.shields.io/badge/Next.js-15-black)
